@@ -1,0 +1,173 @@
+[
+  {
+    "id": "navigation",
+    "category": "Navigation",
+    "title": "Carry a map and compass",
+    "summary": "Prepare a route you can follow if your phone runs out of power.",
+    "sections": [
+      {
+        "heading": "Before departure",
+        "body": "Mark trail junctions and turnaround points on a topographic map. Practice orienting the map with a compass before relying on it."
+      }
+    ],
+    "warning": "A straight-line waypoint bearing can lead across terrain you cannot safely traverse.",
+    "sources": [
+      {
+        "name": "NPS Ten Essentials",
+        "url": "https://www.nps.gov/articles/10essentials.htm"
+      }
+    ]
+  },
+  {
+    "id": "communication",
+    "category": "Emergency communication",
+    "title": "Share a trip plan",
+    "summary": "Leave your route and expected return time with someone you trust.",
+    "sections": [
+      {
+        "heading": "Make a plan",
+        "body": "Record your route, group size, planned return time, and whom your contact should call if you are overdue."
+      }
+    ],
+    "warning": "Confirm local emergency numbers before you leave. A visual SOS only works if someone sees it.",
+    "sources": [
+      {
+        "name": "NPS Trip Planning Guide",
+        "url": "https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm"
+      }
+    ]
+  },
+  {
+    "id": "shelter",
+    "category": "Shelter",
+    "title": "Carry emergency shelter",
+    "summary": "Pack protection against unexpected exposure.",
+    "sections": [
+      {
+        "heading": "Choose and practice",
+        "body": "Bring a lightweight emergency shelter, such as a tarp or bivy, and learn to set it up before leaving."
+      }
+    ],
+    "warning": "Pack clothing and shelter appropriate for overnight conditions even on a day trip.",
+    "sources": [
+      {
+        "name": "NPS Ten Essentials",
+        "url": "https://www.nps.gov/articles/10essentials.htm"
+      }
+    ]
+  },
+  {
+    "id": "water",
+    "category": "Water safety",
+    "title": "Treat backcountry drinking water",
+    "summary": "Plan for safe drinking water before you leave.",
+    "sections": [
+      {
+        "heading": "Treat for germs",
+        "body": "Bring drinking water or a suitable treatment method. CDC recommends a rolling boil for one minute, or three minutes above 1,981 meters (6,500 feet)."
+      }
+    ],
+    "warning": "Boiling does not remove harmful chemicals. Use another source if contamination is suspected.",
+    "sources": [
+      {
+        "name": "CDC Water Treatment",
+        "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
+      }
+    ]
+  },
+  {
+    "id": "cold",
+    "category": "Cold weather",
+    "title": "Prepare for cold and exposure",
+    "summary": "Carry layers for changing conditions and unexpected stops.",
+    "sections": [
+      {
+        "heading": "Pack an insulating layer",
+        "body": "Bring extra clothing suitable for the coldest conditions you expect, plus protection from wind and rain."
+      }
+    ],
+    "warning": "Check the forecast and local alerts before departure. Review cold-weather guidance and training for your destination.",
+    "sources": [
+      {
+        "name": "NPS Ten Essentials",
+        "url": "https://www.nps.gov/articles/10essentials.htm"
+      }
+    ]
+  },
+  {
+    "id": "heat",
+    "category": "Hot weather",
+    "title": "Plan for hot conditions",
+    "summary": "Choose a route and schedule with shade and water in mind.",
+    "sections": [
+      {
+        "heading": "Plan your water supply",
+        "body": "Carry enough water and identify reliable water sources and opportunities to rest before setting out."
+      }
+    ],
+    "warning": "Check local heat advisories and adjust your route or turn back when conditions make it unsafe.",
+    "sources": [
+      {
+        "name": "NPS Trip Planning Guide",
+        "url": "https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm"
+      }
+    ]
+  },
+  {
+    "id": "hazards",
+    "category": "Outdoor hazards",
+    "title": "Check local hazards",
+    "summary": "Find out which conditions can change along your route.",
+    "sections": [
+      {
+        "heading": "Prepare for severe weather",
+        "body": "Check the weather and park alerts. Learn the local procedures for hazards such as flash floods and lightning before leaving."
+      }
+    ],
+    "warning": "Conditions may change faster than you can reach shelter. Follow local closures and official instructions.",
+    "sources": [
+      {
+        "name": "NPS Hike Smart",
+        "url": "https://home.nps.gov/articles/hiking-safety.htm"
+      }
+    ]
+  },
+  {
+    "id": "first-aid",
+    "category": "First aid basics",
+    "title": "Check the scene and call for help",
+    "summary": "Start by assessing scene safety and summoning emergency assistance.",
+    "sections": [
+      {
+        "heading": "At the scene",
+        "body": "Check for danger before approaching. Call the local emergency number or ask a specific person to call and follow the dispatcher’s instructions."
+      }
+    ],
+    "warning": "Provide care within your training. Carry a first-aid kit and learn how to use it before departure.",
+    "sources": [
+      {
+        "name": "American Red Cross First Aid Steps",
+        "url": "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps"
+      }
+    ]
+  },
+  {
+    "id": "preparation",
+    "category": "Preparation and equipment",
+    "title": "Pack the ten essentials",
+    "summary": "Plan equipment around the route, forecast, and likely delays.",
+    "sections": [
+      {
+        "heading": "Check the kit",
+        "body": "Review navigation, sun protection, extra clothing, lighting, first aid, fire supplies, repair tools, extra food, water and emergency shelter."
+      }
+    ],
+    "warning": "Follow local fire restrictions and confirm what additional gear the route requires.",
+    "sources": [
+      {
+        "name": "NPS Ten Essentials",
+        "url": "https://www.nps.gov/articles/10essentials.htm"
+      }
+    ]
+  }
+]
