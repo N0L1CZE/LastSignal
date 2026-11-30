@@ -13,6 +13,7 @@
 - The Xcode project and shared scheme were created on Windows. The iOS Simulator workflow provides the Apple SDK, Xcode, and simulator on a GitHub-hosted Mac.
 - The first hosted build caught a Swift 6 isolation error in the compass dial. Declaring `View` conformance in an extension keeps the drawing on the main actor and allows SwiftUI to interpolate the heading through the nonisolated `Animatable` requirement.
 - The barometer callback keeps a weak capture and uses explicit `self` inside the nested main-actor task as required by the Swift 6 compiler.
+- The invalid waypoint test retains its in-memory model container through its final fetch. The earlier simulator crash report identified that fetch as the failing line.
 - One shortcut ships in source, Save Current Location. The suggested distance and daylight shortcuts are deferred.
 - The bundled guide has one concise article for each requested category. Student review should confirm that the safety guidance is appropriate for the intended audiences and trips.
 - Pressure history covers up to 120 samples per active tools session. The daylight estimate uses a flat horizon and a simplified astronomical model. Near polar transitions, crossing times and the daylight amount have additional uncertainty.
@@ -20,7 +21,9 @@
 
 ## Verification
 
-The Windows checks parse all 12 Swift files and inspect the Xcode target and scheme references, JSON guide and assets, the icon dimensions and format, and Git whitespace. The XCTest cases are included for execution in Xcode. iOS compilation, XCTest execution, simulator launch and physical-device behavior remain pending.
+The Windows checks parsed all 12 Swift files and inspected the Xcode target and scheme references, bundled resources, and Git whitespace.
+
+GitHub Actions built LastSignal with Xcode 16.4 on an Intel macOS runner. All 11 XCTest cases passed on an iPhone 16 Pro simulator running iOS 18.5. The workflow launched the app and captured the Navigate screen. Physical-device checks remain pending. [Verified simulator run](https://github.com/N0L1CZE/LastSignal/actions/runs/46475935399)
 
 ## Simulator and device checklist
 
