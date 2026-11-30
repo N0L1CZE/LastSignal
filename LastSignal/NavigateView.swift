@@ -162,7 +162,7 @@ struct NavigateView: View {
     }
 }
 
-struct CompassDial: View, Animatable {
+struct CompassDial: Animatable {
     var heading: Double
     let hasHeading: Bool
     let target: Double?
@@ -170,7 +170,9 @@ struct CompassDial: View, Animatable {
         get { heading }
         set { heading = newValue }
     }
+}
 
+extension CompassDial: View {
     var body: some View {
         Canvas { context, size in
             let center = CGPoint(x: size.width / 2, y: size.height / 2)

@@ -10,6 +10,10 @@ LastSignal is an English-language iPhone field toolkit for the AP9PT semester pr
 - Nine bundled survival articles with search, topic filters, and persistent bookmarks.
 - Local settings and a **Save Current Location** action in Shortcuts.
 
+## Build and test from Windows
+
+The **iOS Simulator** workflow uses Xcode 16.4 on a GitHub-hosted Mac. Push to `main` to run it automatically, or select **Run workflow** in the repository’s Actions tab. Open a run and download `lastsignal-ios-results` for the build log, XCTest results, and an iPhone simulator screenshot after a successful launch. [iOS Simulator workflow](https://github.com/N0L1CZE/LastSignal/actions/workflows/ios.yml)
+
 ## Run on macOS
 
 1. Install Xcode 16 or later with an iOS 18 or later simulator runtime.
