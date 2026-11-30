@@ -33,8 +33,8 @@ jobs:
       - name: Package LastSignal for personal signing
         run: |
           app=DerivedData/Build/Products/Release-iphoneos/LastSignal.app
-          xcrun lipo -verify_arch arm64 "$app/LastSignal"
-          xcrun vtool -show-build "$app/LastSignal" | grep -E 'platform +IOS$'
+          xcrun lipo "$app/LastSignal" -verify_arch arm64
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleSupportedPlatforms:0' "$app/Info.plist")" = iPhoneOS
           /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$app/Info.plist"
           mkdir -p package/Payload
           ditto "$app" package/Payload/LastSignal.app
