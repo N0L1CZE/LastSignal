@@ -10,7 +10,9 @@
 
 ## Scope and implementation problems
 
-- The checked-in Xcode project and shared scheme were created on Windows. The Windows environment has no Swift compiler, Apple SDK, simulator, or Xcode. The project needs a macOS build and device run to establish the build and runtime acceptance criteria.
+- The Xcode project and shared scheme were created on Windows. The iOS Simulator workflow provides the Apple SDK, Xcode, and simulator on a GitHub-hosted Mac.
+- The first hosted build caught a Swift 6 isolation error in the compass dial. Declaring `View` conformance in an extension keeps the drawing on the main actor and allows SwiftUI to interpolate the heading through the nonisolated `Animatable` requirement.
+- The barometer callback keeps a weak capture and uses explicit `self` inside the nested main-actor task as required by the Swift 6 compiler.
 - One shortcut ships in source, Save Current Location. The suggested distance and daylight shortcuts are deferred.
 - The bundled guide has one concise article for each requested category. Student review should confirm that the safety guidance is appropriate for the intended audiences and trips.
 - Pressure history covers up to 120 samples per active tools session. The daylight estimate uses a flat horizon and a simplified astronomical model. Near polar transitions, crossing times and the daylight amount have additional uncertainty.

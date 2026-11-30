@@ -37,16 +37,18 @@ final class PressureService {
             let pressure = data.map { $0.pressure.doubleValue * 10 }
             let message = failure?.localizedDescription
             Task { @MainActor [weak self] in
-                guard let self, running, generation == session else { return }
+                guard let self, self.running, self.generation == session else { return }
                 if let message {
-                    error = message
-                    stop()
+                    self.error = message
+                    self.stop()
                     return
                 }
-                if let altitude, altitude.isFinite { relative = altitude }
+                if let altitude, altitude.isFinite { self.relative = altitude }
                 if let pressure, pressure.isFinite, pressure > 0 {
-                    readings.append(PressureReading(time: .now, hPa: pressure))
-                    if readings.count > 120 { readings.removeFirst(readings.count - 120) }
+                    self.readings.append(PressureReading(time: .now, hPa: pressure))
+                    if self.readings.count > 120 {
+                        self.readings.removeFirst(self.readings.count - 120)
+                    }
                 }
             }
         }
