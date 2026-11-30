@@ -50,7 +50,9 @@ final class PersistenceTests: XCTestCase {
 
     @MainActor
     func testRejectInvalidDrafts() throws {
-        let context = try LocalStore.make(inMemory: true).mainContext
+        let store = try LocalStore.make(inMemory: true)
+        defer { withExtendedLifetime(store) {} }
+        let context = store.mainContext
         let point = Coordinate(latitude: 1, longitude: 2)
         let drafts = [
             WaypointDraft(name: " ", coordinate: point),

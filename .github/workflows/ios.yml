@@ -37,6 +37,7 @@ jobs:
           xcrun simctl boot "$udid"
 
       - name: Build and run XCTest
+        id: xctest
         shell: bash
         run: |
           xcodebuild test \
@@ -51,10 +52,18 @@ jobs:
             2>&1 | tee artifacts/xcodebuild.log
 
       - name: Launch LastSignal and capture screenshot
+        if: ${{ !cancelled() }}
+        env:
+          TEST_OUTCOME: ${{ steps.xctest.outcome }}
         shell: bash
         run: |
+          app=DerivedData/Build/Products/Debug-iphonesimulator/LastSignal.app
+          if [[ ! -x "$app/LastSignal" && "$TEST_OUTCOME" != success ]]; then
+            echo "No simulator executable is available. See the Xcode build log."
+            exit 0
+          fi
           xcrun simctl bootstatus "$SIMULATOR_UDID" -b
-          xcrun simctl install "$SIMULATOR_UDID" DerivedData/Build/Products/Debug-iphonesimulator/LastSignal.app
+          xcrun simctl install "$SIMULATOR_UDID" "$app"
           launch=$(xcrun simctl launch --terminate-running-process "$SIMULATOR_UDID" "$BUNDLE_ID")
           echo "$launch"
           sleep 3
